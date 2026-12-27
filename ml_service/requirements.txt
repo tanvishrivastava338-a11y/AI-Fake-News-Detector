@@ -1,10 +1,9 @@
-flask
-uvicorn
 fastapi
-transformers
+uvicorn[standard]
+transformers==4.56.1
 torch
 pillow
-opencv-python
+opencv-python-headless
 numpy
 python-multipart
-werkzeug
+safetensors

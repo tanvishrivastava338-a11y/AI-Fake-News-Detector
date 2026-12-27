@@ -1,0 +1,12 @@
+               precision    recall  f1-score   support
+
+pants_on_fire       0.37      0.47      0.41       303
+        false       0.51      0.32      0.40       660
+  barely_true       0.23      0.24      0.24       360
+    half_true       0.26      0.29      0.28       371
+  mostly_true       0.29      0.27      0.28       343
+         true       0.23      0.33      0.27       259
+
+     accuracy                           0.32      2296
+    macro avg       0.31      0.32      0.31      2296
+ weighted avg       0.34      0.32      0.32      2296

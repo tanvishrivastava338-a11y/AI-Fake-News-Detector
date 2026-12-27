@@ -5,16 +5,40 @@ env/
 
 # Python cache
 __pycache__/
-*.pyc
+*.py[cod]
 
-# Node.js
+# Node.js dependencies
 node_modules/
 
-# Environment/secrets
+# Next.js build output
+.next/
+out/
+
+# Environment files and secrets
 .env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
 
 # VS Code
 .vscode/
 
-# Logs
-*.log.next/
+# Python test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Model training checkpoints (preserve locally, don't commit)
+ml_service/artifacts/transformer_text/checkpoints/
+
+# Temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Compiled backend output
+Backend/dist/

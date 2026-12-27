@@ -1,0 +1,15 @@
+{
+    "model": "distilbert-base-uncased",
+    "dataset": "chengxuphd/liar2",
+    "accuracy": 0.31794425087108014,
+    "macro_f1": 0.311871423102178,
+    "labels": {
+        "0": "pants_on_fire",
+        "1": "false",
+        "2": "barely_true",
+        "3": "half_true",
+        "4": "mostly_true",
+        "5": "true"
+    },
+    "test_samples": 2296
+}
